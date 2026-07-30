@@ -1,4 +1,4 @@
-# Muaiso
+hannesriecke-stack 
 # 💫 About Me:
 **Java · Next.js · React**<br><br>Wirtschaftsinformatik B.Sc. @ Uni Leipzig (ab 2027)<br><br>Building a Family-Tree app for large-scale genealogy data.
 
